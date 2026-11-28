@@ -21,7 +21,7 @@ chart, and a sample of its flags was reviewed by hand.
 ## Contents
 
 ```text
-paper/    The preprint (PDF), identical to the Zenodo version.
+paper/    The preprint (PDF), identical to the Zenodo version, and the graphical abstract (PNG).
 data/     Births, prompts and the readings themselves.
 results/  Per-reading detector output and the aggregated tables.
 review/   Manual classification of detector flags and of unflagged readings.

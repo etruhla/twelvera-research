@@ -1,0 +1,238 @@
+{
+ "n_charts": 50,
+ "n_samples_10m_per_chart": 52560,
+ "n_samples_1h_per_chart": 8760,
+ "n_points_1h_total": 438000,
+ "pairs_per_chart": 120,
+ "transit_orb": "3 deg (sextile 2 deg), engine TransitOrb",
+ "models": {
+  "binary": {
+   "jumps_gt_0.5_1h_total": 129860,
+   "jumps_gt_0.5_1h_per_chart_year_mean": 2597.2,
+   "jumps_gt_0.5_1h_per_chart_min_max": [
+    2326,
+    2772
+   ],
+   "jumps_gt_0.5_10m_total": 161337,
+   "max_abs_dS_1h": 6.0,
+   "max_abs_dS_10m": 3.0,
+   "ratio_max_dS_1h_over_10m": 2.0,
+   "max_abs_d2S_1h": 6.0,
+   "max_abs_d2S_10m": 4.0,
+   "ratio_max_d2S_1h_over_10m": 1.5,
+   "max_slope_per_hour_from_10m": 18.0,
+   "without_transiting_moon_jumps_gt_0.5_1h_total": 38158,
+   "without_transiting_moon_max_abs_dS_1h": 4.0,
+   "jump_size_counts_1h": {
+    "1": 118113,
+    "2": 10961,
+    "3": 693,
+    "4": 81,
+    "6": 2,
+    "5": 10
+   },
+   "jump_size_counts_10m": {
+    "1": 158620,
+    "2": 2692,
+    "3": 25
+   }
+  },
+  "kernel_orb_scaled": {
+   "jumps_gt_0.5_1h_total": 30919,
+   "jumps_gt_0.5_1h_per_chart_year_mean": 618.38,
+   "jumps_gt_0.5_1h_per_chart_min_max": [
+    146,
+    1528
+   ],
+   "jumps_gt_0.5_10m_total": 0,
+   "max_abs_dS_1h": 1.5104206195687873,
+   "max_abs_dS_10m": 0.2603789031410191,
+   "ratio_max_dS_1h_over_10m": 5.800856372571613,
+   "max_abs_d2S_1h": 1.0348083688713725,
+   "max_abs_d2S_10m": 0.044785798469814786,
+   "ratio_max_d2S_1h_over_10m": 23.10572556987733,
+   "max_slope_per_hour_from_10m": 1.5622734188461145,
+   "without_transiting_moon_jumps_gt_0.5_1h_total": 0,
+   "without_transiting_moon_max_abs_dS_1h": 0.3226321963704759
+  },
+  "linear_orb_scaled": {
+   "jumps_gt_0.5_1h_total": 17973,
+   "jumps_gt_0.5_1h_per_chart_year_mean": 359.46,
+   "jumps_gt_0.5_1h_per_chart_min_max": [
+    61,
+    1147
+   ],
+   "jumps_gt_0.5_10m_total": 0,
+   "max_abs_dS_1h": 1.2196714999999845,
+   "max_abs_dS_10m": 0.21384583333335794,
+   "ratio_max_dS_1h_over_10m": 5.70350836856697,
+   "max_abs_d2S_1h": 1.6148266666666657,
+   "max_abs_d2S_10m": 0.1830844999999881,
+   "ratio_max_d2S_1h_over_10m": 8.82011675847366,
+   "max_slope_per_hour_from_10m": 1.2830750000001476,
+   "without_transiting_moon_jumps_gt_0.5_1h_total": 0,
+   "without_transiting_moon_max_abs_dS_1h": 0.27938033333333934
+  },
+  "gauss_sigma_half_orb_cut": {
+   "jumps_gt_0.5_1h_total": 22947,
+   "jumps_gt_0.5_1h_per_chart_year_mean": 458.94,
+   "jumps_gt_0.5_1h_per_chart_min_max": [
+    103,
+    1284
+   ],
+   "jumps_gt_0.5_10m_total": 2,
+   "max_abs_dS_1h": 1.2737831804271451,
+   "max_abs_dS_10m": 0.5244341469952616,
+   "ratio_max_dS_1h_over_10m": 2.4288715517959094,
+   "max_abs_d2S_1h": 1.2774086281504786,
+   "max_abs_d2S_10m": 0.5142401209687293,
+   "ratio_max_d2S_1h_over_10m": 2.484070332248847,
+   "max_slope_per_hour_from_10m": 3.1466048819715695,
+   "without_transiting_moon_jumps_gt_0.5_1h_total": 1,
+   "without_transiting_moon_max_abs_dS_1h": 0.5424489995887827
+  },
+  "kernel_fixed_w6_cut": {
+   "jumps_gt_0.5_1h_total": 118710,
+   "jumps_gt_0.5_1h_per_chart_year_mean": 2374.2,
+   "jumps_gt_0.5_1h_per_chart_min_max": [
+    2102,
+    2616
+   ],
+   "jumps_gt_0.5_10m_total": 161246,
+   "max_abs_dS_1h": 3.6906262716024454,
+   "max_abs_dS_10m": 2.175174616307956,
+   "ratio_max_dS_1h_over_10m": 1.6967034480508738,
+   "max_abs_d2S_1h": 3.859011716899067,
+   "max_abs_d2S_10m": 2.455764639162206,
+   "ratio_max_d2S_1h_over_10m": 1.5714094320600627,
+   "max_slope_per_hour_from_10m": 13.051047697847736,
+   "without_transiting_moon_jumps_gt_0.5_1h_total": 38140,
+   "without_transiting_moon_max_abs_dS_1h": 2.7218470328698245
+  }
+ },
+ "stations_2027": [
+  {
+   "body": "MERCURY",
+   "utc": "2027-02-09T17:40:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "MERCURY",
+   "utc": "2027-03-03T12:30:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "MERCURY",
+   "utc": "2027-06-10T18:20:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "MERCURY",
+   "utc": "2027-07-04T19:40:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "MERCURY",
+   "utc": "2027-10-07T14:40:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "MERCURY",
+   "utc": "2027-10-28T14:10:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "MARS",
+   "utc": "2027-01-10T13:00:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "MARS",
+   "utc": "2027-04-01T14:10:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "JUPITER",
+   "utc": "2027-04-13T02:10:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "SATURN",
+   "utc": "2027-08-09T18:10:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "SATURN",
+   "utc": "2027-12-24T02:50:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "URANUS",
+   "utc": "2027-02-08T12:30:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "URANUS",
+   "utc": "2027-09-15T09:10:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "NEPTUNE",
+   "utc": "2027-07-09T22:50:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "NEPTUNE",
+   "utc": "2027-12-15T09:10:00Z",
+   "kind": "direct"
+  },
+  {
+   "body": "PLUTO",
+   "utc": "2027-05-08T13:00:00Z",
+   "kind": "retrograde"
+  },
+  {
+   "body": "PLUTO",
+   "utc": "2027-10-18T04:00:00Z",
+   "kind": "direct"
+  }
+ ],
+ "figure_event": {
+  "chart": 3,
+  "transit_body": "JUPITER",
+  "natal_point": "ASC",
+  "aspect": "SQUARE",
+  "station_utc": "2027-04-13T02:10:00Z",
+  "station_kind": "direct",
+  "d_at_station_deg": 1.1709,
+  "orb_deg": 3.0,
+  "stationary_type": "near_miss_min",
+  "exact_within_60d": false,
+  "binary_value_at_station": 1,
+  "kernel_value_at_station": 0.7185,
+  "binary_switches_within_60d": 2
+ },
+ "station_events": {
+  "pairs_in_orb_at_station": 1251,
+  "near_miss_min": 622,
+  "near_miss_min_without_exact_60d": 380,
+  "local_max": 627,
+  "kernel_value_at_station_near_miss_noexact_mean": 0.48917763157894734,
+  "kernel_value_at_station_near_miss_noexact_min_max": [
+   0.0,
+   0.9991
+  ],
+  "binary_switches_within_60d_counts": {
+   "0": 437,
+   "1": 131,
+   "2": 237,
+   "4": 16,
+   "5": 23,
+   "6": 106,
+   "7": 80,
+   "8": 187,
+   "9": 28,
+   "10": 6
+  }
+ }
+}

@@ -1,0 +1,49 @@
+convention_a,convention_b,pair_group,n_pairs,pooled_jaccard,disagreements_per_pair_per_chart,pct_of_all_disagreements_with_axes,pct_of_body_body_disagreements
+L,F8,fast-fast,10,0.7522,0.1011,15.68,21.61
+L,F8,fast-slow,25,0.7496,0.1008,39.11,53.90
+L,F8,slow-slow,10,0.7100,0.1145,17.77,24.49
+L,F8,axis,20,0.7514,0.0884,27.43,
+L,F8,luminary (body-body),17,0.6880,0.1376,36.30,50.02
+L,F8,non-luminary (body-body),28,0.7794,0.0835,36.27,49.98
+L,F6,fast-fast,10,0.5839,0.1672,40.13,40.13
+L,F6,fast-slow,25,0.7598,0.0840,50.40,50.40
+L,F6,slow-slow,10,0.8728,0.0395,9.47,9.47
+L,F6,axis,20,1.0000,0.0000,0.00,
+L,F6,luminary (body-body),17,0.6110,0.1595,65.06,65.06
+L,F6,non-luminary (body-body),28,0.8363,0.0520,34.94,34.94
+AD,L,fast-fast,10,0.6542,0.1397,24.00,29.62
+AD,L,fast-slow,25,0.7246,0.1036,44.52,54.94
+AD,L,slow-slow,10,0.7865,0.0728,12.52,15.44
+AD,L,axis,20,0.8228,0.0552,18.97,
+AD,L,luminary (body-body),17,0.6321,0.1566,45.76,56.47
+AD,L,non-luminary (body-body),28,0.7866,0.0733,35.27,43.53
+AD+L,L,fast-fast,10,0.7864,0.0863,15.43,20.48
+AD+L,L,fast-slow,25,0.7340,0.1049,46.87,62.23
+AD+L,L,slow-slow,10,0.7865,0.0728,13.01,17.28
+AD+L,L,axis,20,0.7890,0.0691,24.70,
+AD+L,L,luminary (body-body),17,0.7190,0.1272,38.63,51.30
+AD+L,L,non-luminary (body-body),28,0.7866,0.0733,36.68,48.70
+AD,F8,fast-fast,10,0.8508,0.0467,12.91,18.57
+AD,F8,fast-slow,25,0.8434,0.0556,38.41,55.27
+AD,F8,slow-slow,10,0.8278,0.0657,18.17,26.15
+AD,F8,axis,20,0.8448,0.0552,30.52,
+AD,F8,luminary (body-body),17,0.8520,0.0495,23.27,33.49
+AD,F8,non-luminary (body-body),28,0.8350,0.0597,46.22,66.51
+F8,F6,fast-fast,10,0.7500,0.0782,13.67,19.79
+F8,F6,fast-slow,25,0.7490,0.0890,38.92,56.34
+F8,F6,slow-slow,10,0.7527,0.0943,16.49,23.87
+F8,F6,axis,20,0.7514,0.0884,30.91,
+F8,F6,luminary (body-body),17,0.7491,0.0839,24.93,36.09
+F8,F6,non-luminary (body-body),28,0.7507,0.0902,44.16,63.91
+FAS,L,fast-fast,10,0.7840,0.0878,12.94,18.18
+FAS,L,fast-slow,25,0.7144,0.1157,42.64,59.90
+FAS,L,slow-slow,10,0.7062,0.1058,15.61,21.92
+FAS,L,axis,20,0.7189,0.0977,28.81,
+FAS,L,luminary (body-body),17,0.7223,0.1269,31.81,44.68
+FAS,L,non-luminary (body-body),28,0.7335,0.0954,39.39,55.32
+FAS,F8,fast-fast,10,0.7952,0.0726,18.30,25.01
+FAS,F8,fast-slow,25,0.8352,0.0628,39.61,54.13
+FAS,F8,slow-slow,10,0.8413,0.0605,15.27,20.87
+FAS,F8,axis,20,0.8561,0.0532,26.82,
+FAS,F8,luminary (body-body),17,0.7898,0.0835,35.83,48.96
+FAS,F8,non-luminary (body-body),28,0.8538,0.0529,37.35,51.04
