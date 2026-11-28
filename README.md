@@ -7,8 +7,9 @@ folder with a README that describes the files.
 | Folder | Study | Publication |
 | --- | --- | --- |
 | [`llm-natal-chart-accuracy/`](llm-natal-chart-accuracy/) | Factual Accuracy of Large Language Models in Natal Chart Interpretation: A Comparative Study of 22 Models | Preprint, November 2026, https://doi.org/10.5281/zenodo.24615466 |
+| [`aspect-base-rates/`](aspect-base-rates/) | What Should Chance Look Like? Base Rates of Planetary Aspects, 1900–2100, and False Positives in Aspect Studies | Preprint, November 2026, https://doi.org/10.5281/zenodo.24633982 |
 
-Studies use synthetic birth data only. The work concerns what astrology
+Studies use synthetic birth data only or no data about people at all. The work concerns what astrology
 software and language models compute, not the validity of astrology.
 
 Contact: Vít Hnilica, vit.hnilica@twelvera.com,

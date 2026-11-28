@@ -1,0 +1,21 @@
+rank,pair,aspect,orb_deg,O_pct,O_ci_low_pct,O_ci_high_pct,E_pct,OE,OE_ci_low,OE_ci_high,cause_class
+1,SUN-VENUS,SEXTILE,12.5,0.000,0.000,0.000,13.889,0.000,0.000,0.000,geometric (elongation limit)
+2,SUN-VENUS,SQUARE,12.5,0.000,0.000,0.000,13.889,0.000,0.000,0.000,geometric (elongation limit)
+3,SUN-VENUS,TRINE,12.5,0.000,0.000,0.000,13.889,0.000,0.000,0.000,geometric (elongation limit)
+4,SUN-MERCURY,SEXTILE,12,0.000,0.000,0.000,13.333,0.000,0.000,0.000,geometric (elongation limit)
+5,SUN-MERCURY,SQUARE,12,0.000,0.000,0.000,13.333,0.000,0.000,0.000,geometric (elongation limit)
+6,SUN-MERCURY,TRINE,12,0.000,0.000,0.000,13.333,0.000,0.000,0.000,geometric (elongation limit)
+7,MERCURY-VENUS,SQUARE,7.5,0.000,0.000,0.000,8.333,0.000,0.000,0.000,geometric (elongation limit)
+8,MERCURY-VENUS,TRINE,7.5,0.000,0.000,0.000,8.333,0.000,0.000,0.000,geometric (elongation limit)
+9,SUN-VENUS,OPPOSITION,12.5,0.000,0.000,0.000,6.944,0.000,0.000,0.000,geometric (elongation limit)
+10,SUN-MERCURY,OPPOSITION,12,0.000,0.000,0.000,6.667,0.000,0.000,0.000,geometric (elongation limit)
+11,MERCURY-VENUS,OPPOSITION,7.5,0.000,0.000,0.000,4.167,0.000,0.000,0.000,geometric (elongation limit)
+12,NEPTUNE-PLUTO,CONJUNCTION,5,0.000,0.000,0.000,2.778,0.000,0.000,0.000,long cycle (few synodic cycles in 200 y)
+13,NEPTUNE-PLUTO,OPPOSITION,5,0.000,0.000,0.000,2.778,0.000,0.000,0.000,long cycle (few synodic cycles in 200 y)
+14,NEPTUNE-PLUTO,SEXTILE,5,33.442,27.784,39.570,5.556,6.020,5.001,7.123,long cycle (few synodic cycles in 200 y)
+15,SUN-MERCURY,CONJUNCTION,12,36.411,36.100,36.743,6.667,5.462,5.415,5.511,geometric (elongation limit)
+16,MERCURY-VENUS,CONJUNCTION,7.5,12.592,11.600,13.551,4.167,3.022,2.784,3.252,geometric (elongation limit)
+17,SUN-MARS,OPPOSITION,12.25,2.337,2.012,2.677,6.806,0.343,0.296,0.393,retrograde motion
+18,VENUS-MARS,OPPOSITION,7.75,1.515,1.301,1.746,4.306,0.352,0.302,0.406,solar coupling (inner planet near Sun) + retrograde
+19,SUN-VENUS,CONJUNCTION,12.5,19.287,18.070,20.658,6.944,2.777,2.602,2.975,geometric (elongation limit)
+20,MERCURY-MARS,OPPOSITION,7.25,1.467,1.167,1.806,4.028,0.364,0.290,0.448,solar coupling (inner planet near Sun) + retrograde
