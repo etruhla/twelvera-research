@@ -1,0 +1,131 @@
+// Dočasný generátor vstupů pro článek C (Correlation); po běhu se maže.
+// Kopie zdroje leží v /mnt/project-files/navrhy/correlation-c/.
+package main
+
+import (
+	"context"
+	"encoding/json"
+	"fmt"
+	"math/rand"
+	"os"
+	"time"
+	_ "time/tzdata"
+
+	"github.com/etruhla/astrolog/api-server/astroengine"
+)
+
+type city struct {
+	Name, Country, TZ string
+	Lat, Lon          float64
+}
+
+// Velká města na všech obydlených kontinentech, souřadnice zaokrouhlené
+// na setiny stupně (přesnost domů tu nehraje roli, jen realistická šířka).
+var cities = []city{
+	{"Prague", "Czechia", "Europe/Prague", 50.08, 14.42},
+	{"London", "United Kingdom", "Europe/London", 51.51, -0.13},
+	{"Paris", "France", "Europe/Paris", 48.86, 2.35},
+	{"Berlin", "Germany", "Europe/Berlin", 52.52, 13.40},
+	{"Madrid", "Spain", "Europe/Madrid", 40.42, -3.70},
+	{"Rome", "Italy", "Europe/Rome", 41.90, 12.50},
+	{"Warsaw", "Poland", "Europe/Warsaw", 52.23, 21.01},
+	{"Stockholm", "Sweden", "Europe/Stockholm", 59.33, 18.07},
+	{"Athens", "Greece", "Europe/Athens", 37.98, 23.73},
+	{"Istanbul", "Turkey", "Europe/Istanbul", 41.01, 28.98},
+	{"Moscow", "Russia", "Europe/Moscow", 55.76, 37.62},
+	{"Cairo", "Egypt", "Africa/Cairo", 30.04, 31.24},
+	{"Lagos", "Nigeria", "Africa/Lagos", 6.52, 3.38},
+	{"Nairobi", "Kenya", "Africa/Nairobi", -1.29, 36.82},
+	{"Johannesburg", "South Africa", "Africa/Johannesburg", -26.20, 28.05},
+	{"Mumbai", "India", "Asia/Kolkata", 19.08, 72.88},
+	{"Delhi", "India", "Asia/Kolkata", 28.61, 77.21},
+	{"Bangkok", "Thailand", "Asia/Bangkok", 13.76, 100.50},
+	{"Beijing", "China", "Asia/Shanghai", 39.90, 116.41},
+	{"Shanghai", "China", "Asia/Shanghai", 31.23, 121.47},
+	{"Tokyo", "Japan", "Asia/Tokyo", 35.68, 139.69},
+	{"Seoul", "South Korea", "Asia/Seoul", 37.57, 126.98},
+	{"Manila", "Philippines", "Asia/Manila", 14.60, 120.98},
+	{"Jakarta", "Indonesia", "Asia/Jakarta", -6.21, 106.85},
+	{"Sydney", "Australia", "Australia/Sydney", -33.87, 151.21},
+	{"Melbourne", "Australia", "Australia/Melbourne", -37.81, 144.96},
+	{"Auckland", "New Zealand", "Pacific/Auckland", -36.85, 174.76},
+	{"New York", "United States", "America/New_York", 40.71, -74.01},
+	{"Chicago", "United States", "America/Chicago", 41.88, -87.63},
+	{"Los Angeles", "United States", "America/Los_Angeles", 34.05, -118.24},
+	{"Toronto", "Canada", "America/Toronto", 43.65, -79.38},
+	{"Vancouver", "Canada", "America/Vancouver", 49.28, -123.12},
+	{"Mexico City", "Mexico", "America/Mexico_City", 19.43, -99.13},
+	{"Bogotá", "Colombia", "America/Bogota", 4.71, -74.07},
+	{"Lima", "Peru", "America/Lima", -12.05, -77.04},
+	{"São Paulo", "Brazil", "America/Sao_Paulo", -23.55, -46.63},
+	{"Buenos Aires", "Argentina", "America/Argentina/Buenos_Aires", -34.60, -58.38},
+	{"Santiago", "Chile", "America/Santiago", -33.45, -70.67},
+	{"Tehran", "Iran", "Asia/Tehran", 35.69, 51.39},
+	{"Dublin", "Ireland", "Europe/Dublin", 53.35, -6.26},
+}
+
+type birth struct {
+	ID          string          `json:"id"`
+	City        string          `json:"city"`
+	Country     string          `json:"country"`
+	Latitude    float64         `json:"latitude"`
+	Longitude   float64         `json:"longitude"`
+	Timezone    string          `json:"timezone"`
+	LocalDate   string          `json:"localDate"`
+	LocalTime   string          `json:"localTime,omitempty"`
+	TimeKnown   bool            `json:"timeKnown"`
+	UTC         string          `json:"utc"`
+	Chart       json.RawMessage `json:"chart"`
+	DayMoonFrom json.RawMessage `json:"dayStartChart,omitempty"`
+	DayMoonTo   json.RawMessage `json:"dayEndChart,omitempty"`
+}
+
+func chart(at time.Time, c city, known bool) json.RawMessage {
+	req := astroengine.BaseRequest{Birth: astroengine.Birth{At: at.Format(time.RFC3339), Place: astroengine.Place{Latitude: c.Lat, Longitude: c.Lon}}}
+	req.Detail = "raw"
+	req.Lang = "en"
+	if !known {
+		req.Birth.TimePrecision = "unknown"
+	}
+	out, err := (&astroengine.Engine{}).Chart(context.Background(), req)
+	if err != nil {
+		panic(fmt.Sprint(c.Name, at, err))
+	}
+	return out
+}
+
+func main() {
+	r := rand.New(rand.NewSource(20261125))
+	from := time.Date(1940, 1, 1, 0, 0, 0, 0, time.UTC).Unix()
+	to := time.Date(2011, 1, 1, 0, 0, 0, 0, time.UTC).Unix()
+	var out []birth
+	for i := 0; i < 40; i++ {
+		c := cities[r.Intn(len(cities))]
+		loc, err := time.LoadLocation(c.TZ)
+		if err != nil {
+			panic(err)
+		}
+		utc := time.Unix(from+r.Int63n(to-from), 0).UTC().Truncate(time.Minute)
+		local := utc.In(loc)
+		known := i < 28
+		b := birth{ID: fmt.Sprintf("B%02d", i+1), City: c.Name, Country: c.Country, Latitude: c.Lat, Longitude: c.Lon,
+			Timezone: c.TZ, LocalDate: local.Format("2006-01-02"), TimeKnown: known, UTC: utc.Format(time.RFC3339)}
+		if known {
+			b.LocalTime = local.Format("15:04")
+			b.Chart = chart(local, c, true)
+		} else {
+			// Zástupný čas je poledne; pro kontrolu Luny i začátek a konec dne.
+			noon := time.Date(local.Year(), local.Month(), local.Day(), 12, 0, 0, 0, loc)
+			b.UTC = noon.UTC().Format(time.RFC3339)
+			b.Chart = chart(noon, c, false)
+			b.DayMoonFrom = chart(time.Date(local.Year(), local.Month(), local.Day(), 0, 0, 0, 0, loc), c, false)
+			b.DayMoonTo = chart(time.Date(local.Year(), local.Month(), local.Day(), 23, 59, 0, 0, loc), c, false)
+		}
+		out = append(out, b)
+	}
+	enc := json.NewEncoder(os.Stdout)
+	enc.SetIndent("", " ")
+	if err := enc.Encode(out); err != nil {
+		panic(err)
+	}
+}

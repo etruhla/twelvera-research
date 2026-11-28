@@ -1,0 +1,236 @@
+[
+ {
+  "model": "claude-fable-5-2",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 516
+ },
+ {
+  "model": "claude-opus-5-5",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 480
+ },
+ {
+  "model": "claude-sonnet-5-5",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 867
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash",
+  "provider": "DeepInfra",
+  "pin": "deepinfra/fp8",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "google/gemma-3-4b-it",
+  "provider": "Parasail",
+  "pin": "parasail/bf16",
+  "fingerprint": "vllm-0.23.0-c6c27004",
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "google/gemma-4-26b-a4b-it",
+  "provider": "CoreWeave",
+  "pin": "coreweave/bf16",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 740
+ },
+ {
+  "model": "google/gemma-4-31b-it",
+  "provider": "Crusoe",
+  "pin": "crusoe/bf16",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 234
+ },
+ {
+  "model": "google/gemma-4-31b-it",
+  "provider": "Novita",
+  "pin": "novita/bf16",
+  "fingerprint": "vllm-0.28.0-tp4-33990759",
+  "limit": null,
+  "effort": null,
+  "responses": 343
+ },
+ {
+  "model": "google/gemma-4-31b-it",
+  "provider": "Novita",
+  "pin": "novita/bf16",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 155
+ },
+ {
+  "model": "gpt-5.6-terra",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": 16000,
+  "effort": "medium",
+  "responses": 600
+ },
+ {
+  "model": "gpt-6-luna",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": 16000,
+  "effort": "medium",
+  "responses": 13
+ },
+ {
+  "model": "gpt-6-luna",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": 8000,
+  "effort": "medium",
+  "responses": 360
+ },
+ {
+  "model": "gpt-6.1-sol",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": 8000,
+  "effort": "medium",
+  "responses": 500
+ },
+ {
+  "model": "gpt-6.1-terra",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": 16000,
+  "effort": "medium",
+  "responses": 360
+ },
+ {
+  "model": "gpt-6.2-sol",
+  "provider": null,
+  "pin": null,
+  "fingerprint": null,
+  "limit": 16000,
+  "effort": "medium",
+  "responses": 500
+ },
+ {
+  "model": "ibm-granite/granite-4.2-8b",
+  "provider": "CoreWeave",
+  "pin": "coreweave/bf16",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "liquid/lfm-3-1.7b",
+  "provider": "Liquid",
+  "pin": "liquid",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "meta-llama/llama-3.1-8b-instruct",
+  "provider": "CoreWeave",
+  "pin": "coreweave/bf16",
+  "fingerprint": "vllm-0.22.1.dev0+g0b3ba88f1.d20260529-25c7fbc0",
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "meta-llama/llama-3.2-3b-instruct",
+  "provider": "Parasail",
+  "pin": "parasail/bf16",
+  "fingerprint": "vllm-0.23.0-194450f0",
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "microsoft/phi-4",
+  "provider": "DeepInfra",
+  "pin": "deepinfra/bf16",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 480
+ },
+ {
+  "model": "mistralai/ministral-3b-2512",
+  "provider": "Mistral",
+  "pin": "mistral/eu",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "mistralai/ministral-8b-2512",
+  "provider": "Mistral",
+  "pin": "mistral/eu",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ },
+ {
+  "model": "mistralai/mistral-small-3.2-24b-instruct",
+  "provider": "DeepInfra",
+  "pin": "deepinfra/fp8",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 740
+ },
+ {
+  "model": "openai/gpt-oss-20b",
+  "provider": "DeepInfra",
+  "pin": "deepinfra/bf16",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 585
+ },
+ {
+  "model": "openai/gpt-oss-20b",
+  "provider": "DeepInfra",
+  "pin": "deepinfra/bf16/flex",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 15
+ },
+ {
+  "model": "qwen/qwen3.5-9b",
+  "provider": "Parasail",
+  "pin": "parasail/bf16",
+  "fingerprint": null,
+  "limit": null,
+  "effort": null,
+  "responses": 600
+ }
+]

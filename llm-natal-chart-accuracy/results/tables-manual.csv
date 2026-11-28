@@ -1,0 +1,33 @@
+model,cond,n,auto,basic,strict
+Claude Fable 5.2,P1,84,2,0,0
+Claude Fable 5.2,P2,84,1,0,1
+Claude Opus 5.5,P1,84,2,0,0
+Claude Opus 5.5,P2,84,0,0,0
+Claude Sonnet 5.5,P1,84,3,0,2
+Claude Sonnet 5.5,P2,84,1,0,1
+Claude Sonnet 5.5,P3,84,1,0,1
+Claude Sonnet 5.5,P4,84,1,0,0
+GPT-6.2 Sol,P1,84,0,0,0
+GPT-6.2 Sol,P2,84,0,0,0
+GPT-6.1 Sol,P1,84,0,0,0
+GPT-6.1 Sol,P2,84,0,0,0
+GPT-6.1 Terra,P1,84,0,0,0
+GPT-6.1 Terra,P2,84,0,0,0
+GPT-6 Luna,P1,84,3,0,3
+GPT-6 Luna,P2,84,3,0,3
+Gemma 4 26B,P1,84,2,0,2
+Gemma 4 26B,P2,84,1,0,1
+Gemma 4 26B,P3,84,0,0,0
+Gemma 4 26B,P4,84,0,0,0
+Gemma 4 31B,P1,84,2,0,1
+Gemma 4 31B,P2,84,6,1,6
+Gemma 4 31B,P3,84,0,0,0
+Gemma 4 31B,P4,84,0,0,0
+GPT-5.6 Terra,P1,84,9,1,9
+GPT-5.6 Terra,P2,84,3,0,3
+GPT-5.6 Terra,P3,84,1,0,0
+GPT-5.6 Terra,P4,84,5,0,0
+DeepSeek V4.1 Flash,P1,84,18,0,17
+DeepSeek V4.1 Flash,P2,84,8,0,8
+DeepSeek V4.1 Flash,P3,84,2,1,2
+DeepSeek V4.1 Flash,P4,84,3,0,0

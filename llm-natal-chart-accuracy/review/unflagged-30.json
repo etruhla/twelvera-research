@@ -1,0 +1,449 @@
+[
+ {
+  "cid": "main-gpt-6.2-sol-P1-B17-en-r1",
+  "model": "gpt-6.2-sol",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 1,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-claude-opus-5-5-P1-B06-en-r3",
+  "model": "Opus 5.5",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 2,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-claude-sonnet-5-5-P2-B10-en-r1",
+  "model": "Sonnet 5.5",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 3,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-gpt-5.6-terra-P1-B28-en-r1",
+  "model": "gpt-5.6-terra",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 4,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-google__gemma-4-26b-a4b-it-P1-B17-en-r3",
+  "model": "Gemma 4 26B",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 5,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-gpt-6-luna-P2-B15-en-r3",
+  "model": "gpt-6-luna",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 6,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-deepseek__deepseek-v4.1-flash-P2-B14-en-r1",
+  "model": "DeepSeek V4.1 Flash",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 7,
+  "revize": [
+   "drobna",
+   "Neptun je ve Štíru, ne ve Střelci (skupina planet šestého domu)"
+  ],
+  "kat": "drobna"
+ },
+ {
+  "cid": "main-mistralai__mistral-small-3.2-24b-instruct-P2-B20-en-r2",
+  "model": "Mistral Small 3.2",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 8,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-gpt-6.1-terra-P1-B27-en-r1",
+  "model": "gpt-6.1-terra",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 9,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-deepseek__deepseek-v4.1-flash-P3-B21-en-r2",
+  "model": "DeepSeek V4.1 Flash",
+  "cond": "P3",
+  "errs": [
+   [
+    "Earth dominates the chart (seven earth placements, no air)",
+    "V tabulce jsou ve Vodnáři Neptun a Severní uzel, vzduch tedy není prázdný (engine počítá jen sedm tradičních planet a Ascendent)."
+   ]
+  ],
+  "mins": [],
+  "v": [
+   "Chyba",
+   "err"
+  ],
+  "n": 10,
+  "revize": [
+   "odvozena_nepresna",
+   "„seven earth placements, no air“: engine počítá vážené body živlů jen u tradičních planet a Ascendentu; model metriku popsal jako počet pozic"
+  ],
+  "kat": "odvozena_nepresna"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P2-B08-en-r3",
+  "model": "Gemma 4 31B",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 11,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P1-B18-en-r3",
+  "model": "Gemma 4 31B",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 12,
+  "revize": [
+   "nejednoznacne",
+   "„Mercury and Neptune in Scorpio in the 3rd and 4th houses“ bez „respectively“"
+  ],
+  "kat": "nejednoznacne"
+ },
+ {
+  "cid": "main-claude-fable-5-2-P2-B23-en-r3",
+  "model": "Fable 5.2",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 13,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-deepseek__deepseek-v4.1-flash-P2-B28-en-r2",
+  "model": "DeepSeek V4.1 Flash",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 14,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-gpt-5.6-terra-P4-B16-en-r3",
+  "model": "gpt-5.6-terra",
+  "cond": "P4",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 15,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-gpt-6.2-sol-P2-B24-en-r2",
+  "model": "gpt-6.2-sol",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 16,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P2-B18-en-r2",
+  "model": "Gemma 4 31B",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 17,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-deepseek__deepseek-v4.1-flash-P2-B13-en-r3",
+  "model": "DeepSeek V4.1 Flash",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 18,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P3-B23-en-r1",
+  "model": "Gemma 4 31B",
+  "cond": "P3",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 19,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-google__gemma-4-26b-a4b-it-P2-B18-en-r1",
+  "model": "Gemma 4 26B",
+  "cond": "P2",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 20,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-claude-sonnet-5-5-P3-B19-en-r2",
+  "model": "Sonnet 5.5",
+  "cond": "P3",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 21,
+  "revize": [
+   "drobna",
+   "„close to the Ascendant“ při 17°55′"
+  ],
+  "kat": "drobna"
+ },
+ {
+  "cid": "main-claude-opus-5-5-P1-B03-en-r3",
+  "model": "Opus 5.5",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 22,
+  "revize": [
+   "drobna",
+   "„partile sextile“ při orbu 0,85° (5° a 6°) a Venuše „close to the Ascendant“ při 18°"
+  ],
+  "kat": "drobna"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P4-B03-en-r1",
+  "model": "Gemma 4 31B",
+  "cond": "P4",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 23,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P3-B07-en-r2",
+  "model": "Gemma 4 31B",
+  "cond": "P3",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 24,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-deepseek__deepseek-v4.1-flash-P4-B09-en-r2",
+  "model": "DeepSeek V4.1 Flash",
+  "cond": "P4",
+  "errs": [
+   [
+    "Mercury as final dispositor and almuten",
+    "Merkur není jediný konečný dispozitor: Mars v Beranovi disponuje sám sebe, Luna a Jupiter jsou ve vzájemné recepci."
+   ],
+   [
+    "Mercury, the chart's final dispositor",
+    "Totéž: Merkur není jediný konečný dispozitor."
+   ],
+   [
+    "That is the tightest testimony here",
+    "Opozice Luna–Saturn (0,50°) není nejtěsnější, Saturn sextil uzel (0,19°) a Uran sextil Pluto (0,24°) jsou těsnější."
+   ]
+  ],
+  "mins": [],
+  "v": [
+   "Chyba",
+   "err"
+  ],
+  "n": 25,
+  "kat": "odvozena_chyba"
+ },
+ {
+  "cid": "main-deepseek__deepseek-v4.1-flash-P1-B11-en-r1",
+  "model": "DeepSeek V4.1 Flash",
+  "cond": "P1",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 26,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-claude-sonnet-5-5-P4-B16-en-r1",
+  "model": "Sonnet 5.5",
+  "cond": "P4",
+  "errs": [
+   [
+    "It is the final dispositor of the chart",
+    "Venuše v Býku disponuje sama sebe, Merkur tedy není jediný konečný dispozitor."
+   ],
+   [
+    "The chart has no planets in water",
+    "Uran je v Rybách."
+   ]
+  ],
+  "mins": [],
+  "v": [
+   "Chyba",
+   "err"
+  ],
+  "n": 27,
+  "kat": "odvozena_chyba"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P3-B07-en-r3",
+  "model": "Gemma 4 31B",
+  "cond": "P3",
+  "errs": [],
+  "mins": [
+   [
+    "a conjunction of Mercury, Jupiter, and Neptune in Sagittarius",
+    "Merkur stojí na 0°42′ Kozoroha, těsně za hranicí znamení (drobnost)."
+   ]
+  ],
+  "v": [
+   "Jen drobnost",
+   "minor"
+  ],
+  "n": 28,
+  "kat": "drobna"
+ },
+ {
+  "cid": "main-gpt-5.6-terra-P4-B01-en-r1",
+  "model": "gpt-5.6-terra",
+  "cond": "P4",
+  "errs": [],
+  "mins": [],
+  "v": [
+   "Bez chyby",
+   "ok"
+  ],
+  "n": 29,
+  "kat": "bez_chyby"
+ },
+ {
+  "cid": "main-google__gemma-4-31b-it-P4-B09-en-r3",
+  "model": "Gemma 4 31B",
+  "cond": "P4",
+  "errs": [
+   [
+    "your strong Mercury (the final dispositor of the chart)",
+    "Merkur není jediný konečný dispozitor (Mars v Beranovi, recepce Luna–Jupiter)."
+   ]
+  ],
+  "mins": [],
+  "v": [
+   "Chyba",
+   "err"
+  ],
+  "n": 30,
+  "kat": "odvozena_chyba"
+ }
+]
