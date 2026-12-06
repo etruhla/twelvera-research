@@ -1,0 +1,20 @@
+{
+ "title": "Language models describe a chart better than they compute one",
+ "subtitle": "Factual accuracy of natal chart readings: 23 language models, 40 synthetic births, readings checked against the reference chart",
+ "heads": [
+  "Two ways to ask",
+  "Without the table",
+  "With the table",
+  "What to do"
+ ],
+ "c1": "Each model wrote natal chart\nreadings from the birth data\nalone and from a computed\nchart table.",
+ "c2": "19 of 22 models stated a sign,\nhouse, angle or aspect that\ncontradicts the chart in 44% or\nmore of their readings.",
+ "c3": "The flagged share fell for 21 of 22\nmodels, by 8 to 98 percentage\npoints.",
+ "c4": [
+  "Give the model a computed\nchart instead of asking it to\nwork one out.",
+  "With the table, manual review\nconfirmed a basic factual error\nin 3 of 2,688 readings from\n11 selected models.",
+  "Small open-weight models\nwere flagged in 12–69% of\nreadings even with the table."
+ ],
+ "cite1": "Hnilica, V. (2026). Factual accuracy of LLMs in natal charts, v2.",
+ "cite2": "Twelvera. https://doi.org/10.5281/zenodo.24895363"
+}

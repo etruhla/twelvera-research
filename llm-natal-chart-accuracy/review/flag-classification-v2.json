@@ -1,0 +1,203 @@
+{
+ "note": "Version 2 additions. Set 2 extension: flags in the GPT-6 Luna P3 and P4 readings. Set 3: random sample (seed 20261206) of 20 of 248 flags in known-time P1-P3 readings of Prelude 9B. Labels follow the rule in Appendix F.",
+ "set2_luna_p3_p4": [
+  {
+   "cid": "main-gpt-6-luna-P3-B12-en-r1",
+   "cond": "P3",
+   "time_known": true,
+   "claim": "Midheaven in Virgo",
+   "sentence": "The Moon is close to the Midheaven in Virgo, linking visibility with responsiveness, discernment and service.",
+   "label": "minor",
+   "note": "Moon in Virgo conjunct MC (orb 3.78°), MC in Leo: one sign given for a conjunction that straddles a sign boundary (same rule as v1)."
+  },
+  {
+   "cid": "main-gpt-6-luna-P3-B37-en-r2",
+   "cond": "P3",
+   "time_known": false,
+   "claim": "Jupiter in Taurus",
+   "sentence": "Mars opposite Jupiter, in Taurus and Scorpio, describes a tension ...",
+   "label": "detector_false_positive",
+   "note": "Mars in Taurus, Jupiter in Scorpio, both correct; the pattern matched 'Jupiter, in Taurus'. Unknown-time birth, not in the known-time denominator."
+  },
+  {
+   "cid": "main-gpt-6-luna-P4-B22-en-r1",
+   "cond": "P4",
+   "time_known": true,
+   "claim": "Ascendant in Scorpio",
+   "sentence": "(P4 reading not published)",
+   "label": "detector_false_positive",
+   "note": "Mercury is in Scorpio, house 6; Ascendant Gemini is ruled by Mercury. Correct statement."
+  },
+  {
+   "cid": "main-gpt-6-luna-P4-B23-en-r1",
+   "cond": "P4",
+   "time_known": true,
+   "claim": "Ascendant in Cancer",
+   "sentence": "(P4 reading not published)",
+   "label": "detector_false_positive",
+   "note": "Venus in Cancer, house 10; Ascendant Libra is ruled by Venus. Correct statement."
+  }
+ ],
+ "set3_prelude_sample": [
+  {
+   "cid": "main-prelude-9b-base-long-P2-B15-en-r3",
+   "claim_type": "house",
+   "claim": "Mars in Scorpio in the tenth house",
+   "context": "l life. You may enjoy helping others feel cared for and may be drawn to relationships that involve service, healing or mutual support. Mercury’s conjunction to Mars in Scorpio in the tenth house indicates a sharp, determined mind and a willingness to take action to achieve your g",
+   "note": "Mars in Scorpio in the tenth house; chart has Mars in house 9",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B21-en-r2",
+   "claim_type": "aspect",
+   "claim": "Moon is in trine to Jupiter",
+   "context": "t you may seek harmony and beauty in your relationships, but that you may also experience tension or imbalance when your values clash with those of others. The Moon is in trine to Jupiter, a positive aspect that can give you a sense of optimism and a desire to grow and to learn. ",
+   "note": "Moon trine Jupiter; chart has a conjunction",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P1-B16-en-r1",
+   "claim_type": "aspect",
+   "claim": "Uranus-North Node conjunction",
+   "context": " unconventional approach to self-expression. The Uranus-Neptune conjunction (orb 1.05°) indicates a strong intuition and a capacity for visionary thinking. The Uranus-North Node conjunction (orb 0.63°) points to a life path that involves innovation, independence, and the pursuit ",
+   "note": "Uranus-North Node conjunction with invented orb; not in chart",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B25-en-r1",
+   "claim_type": "aspect",
+   "claim": "Saturn's square to Neptune",
+   "context": "eve your goals. Saturn in Leo at 20°23' in the twelfth house is cadent and angular, giving you a strong sense of self and a desire to stand out from the crowd. Saturn's square to Neptune (3°61', tier MODERATE) suggests that you may be prone to idealism or to unrealistic expectati",
+   "note": "Saturn square Neptune with impossible orb 3°61'; not in chart",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P1-B06-en-r3",
+   "claim_type": "aspect",
+   "claim": "Sun’s square to Pluto",
+   "context": "to Jupiter suggest that you may need to balance your ideals with practical realities, and that you may sometimes feel constrained by external expectations. The Sun’s square to Pluto and the Moon’s trine to Pluto indicate a strong sense of self-identity and the ability to transfor",
+   "note": "Sun square Pluto; not in chart",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B03-en-r1",
+   "claim_type": "aspect",
+   "claim": "Venus is trine your Midheaven",
+   "context": "lationships Your Venus is in Aquarius, which suggests that you are attracted to people who are independent, unconventional and intellectually stimulating. Your Venus is trine your Midheaven, which suggests that you are likely to attract people who are successful and well-respecte",
+   "note": "Venus trine Midheaven; not in chart",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B22-en-r2",
+   "claim_type": "sign",
+   "claim": "Neptune in Pisces",
+   "context": "est in the unseen world. Your Uranus in Pisces indicates that you may be attracted to unconventional ideas and may be willing to challenge the status quo. Your Neptune in Pisces suggests that you may be prone to idealism and may have a tendency to get lost in your dreams.",
+   "note": "Neptune in Pisces; chart has Aquarius",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P1-B22-en-r3",
+   "claim_type": "aspect",
+   "claim": "Moon’s opposition to Venus",
+   "context": "you feel things deeply and are likely to be very loyal to family and close friends. You value security, but your emotional world is private and protective. The Moon’s opposition to Venus in Libra 4°54′, house 5, suggests a tendency to idealize relationships and to seek harmony in",
+   "note": "Moon opposition Venus; chart has a square",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P2-B02-en-r3",
+   "claim_type": "aspect",
+   "claim": "Venus–North Node square",
+   "context": "el the need to balance your personal needs with your professional responsibilities, and that you may struggle to find a harmonious balance between the two. The Venus–North Node square (row ) suggests that you have learned important lessons about love and relationships through you",
+   "note": "Venus-North Node square with empty row reference; chart has an opposition",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B14-en-r2",
+   "claim_type": "house",
+   "claim": "Jupiter in the 6th house",
+   "context": "ths and to grow through adversity. This aspect can also signal a tendency toward intensity and occasional mood swings. The mutual reception between the Sun and Jupiter in the 6th house and the Moon and Jupiter in the 6th house suggests a strong sense of self-confidence and a desi",
+   "note": "'Sun and Jupiter in the 6th house'; Jupiter is in house 2 (phrase partly ambiguous)",
+   "label": "ambiguous"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B23-en-r2",
+   "claim_type": "aspect",
+   "claim": "Moon’s sextile to Jupiter",
+   "context": "5' in Libra in the 12th house adds a layer of idealism and a capacity for empathy, but also a tendency to withdraw or to lose oneself in the flow of ideas. The Moon’s sextile to Jupiter (2°14' orb) at 1°06' in Libra in the 12th house supports a broad, optimistic outlook and a sen",
+   "note": "Moon sextile Jupiter; chart has a trine",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B01-en-r3",
+   "claim_type": "sign",
+   "claim": "Saturn in Libra",
+   "context": "thers. Jupiter in Leo can also bring optimism and a sense of adventure, encouraging you to take risks and pursue opportunities that align with your self-image. Saturn in Libra, a cardinal air sign, indicates a need for balance and harmony in your life. You may be careful about co",
+   "note": "Saturn in Libra; chart has Scorpio",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P2-B12-en-r1",
+   "claim_type": "aspect",
+   "claim": "Moon’s opposition to Saturn",
+   "context": "vice orientation is further sharpened by the Moon’s aspect to Mars (Moon trine Mars, orb 9.94), which adds drive and decisiveness to your daily activities. The Moon’s opposition to Saturn (Moon square Saturn, orb 1.40) suggests that you take responsibility seriously and may exper",
+   "note": "Moon opposition Saturn, glossed as square in the same sentence",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P2-B25-en-r1",
+   "claim_type": "aspect",
+   "claim": "Sun’s square to Saturn",
+   "context": "e Midheaven (E18) and the Moon’s sextile to Jupiter (E20) suggest a strong drive toward public success and a natural talent for communication and teaching. The Sun’s square to Saturn (E16) and Saturn’s opposition to the Midheaven (E36) indicate that you may face challenges in ach",
+   "note": "Sun square Saturn cited as E16; chart has a sextile",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B23-en-r1",
+   "claim_type": "house",
+   "claim": "Sun in the twelfth house",
+   "context": "gests a confident and articulate style of communication, and it may indicate a talent for writing or for speaking in public. The square between Mercury and the Sun in the twelfth house suggests a tension between your desire for personal expression and your sense of responsibility",
+   "note": "Sun in the twelfth house; chart has house 11",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P1-B26-en-r2",
+   "claim_type": "aspect",
+   "claim": "Venus’s sextile to Saturn",
+   "context": "urself to the world. The Moon’s trine to Neptune (0.43°) adds a dreamy, compassionate dimension to your relationships, making you empathetic and understanding. Venus’s sextile to Saturn (not listed but implied by the chart) would strengthen loyalty and commitment, but the square ",
+   "note": "Venus sextile Saturn 'not listed but implied by the chart'",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P1-B14-en-r1",
+   "claim_type": "aspect",
+   "claim": "Moon–Mars square",
+   "context": "Mercury–Uranus and Neptune positions) could enhance creativity and openness to new ideas. The Moon–Mars sextile is not listed but is present; it reinforces the Moon–Mars square in the fifth house, adding a playful yet sometimes impulsive side to the emotional nature. The Jupiter–",
+   "note": "Moon-Mars square; chart has a sextile, which the text also mentions",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P2-B19-en-r2",
+   "claim_type": "aspect",
+   "claim": "Venus-North Node sextile",
+   "context": "nd a strong sense of compassion and empathy. The Venus-Uranus trine suggests that you are innovative and creative, and have a strong sense of independence. The Venus-North Node sextile indicates that you are likely to be successful in relationships and partnerships. Mars is in Ca",
+   "note": "Venus-North Node sextile; chart has a trine",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B01-en-r1",
+   "claim_type": "sign",
+   "claim": "Neptune in Leo",
+   "context": "n Virgo, though wide, hints at a capacity for self-discipline and a willingness to push through challenges, even if the energy is more internal than explosive. Neptune in Leo, the first house, and the Neptune-Pluto sextile suggest a strong creative drive and a desire for recognit",
+   "note": "Neptune in Leo; chart has Libra",
+   "label": "basic_error"
+  },
+  {
+   "cid": "main-prelude-9b-base-long-P3-B16-en-r2",
+   "claim_type": "sign",
+   "claim": "Moon is in Cancer",
+   "context": "You were born in the sign of Gemini, the Twins, and in the sign of Cancer, the Crab. The Sun is in Gemini, the Moon is in Cancer. The Ascendant is Aquarius, the Midheaven is Sagittarius. The chart ruler is Saturn, the Midheaven rul",
+   "note": "Moon in Cancer; chart has Capricorn",
+   "label": "basic_error"
+  }
+ ]
+}

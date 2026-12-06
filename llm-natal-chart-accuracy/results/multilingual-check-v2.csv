@@ -1,0 +1,17 @@
+model,jazyk,vykladu,vet_se_znamenim_a_odkazem,neodpovida_odkazu,vet_se_znamenim_bez_odkazu,odkazu,odkaz_na_neexistujici_radek
+gpt-6-luna,en,20,232,0,0,1061,0
+gpt-6-luna,cs,20,188,0,0,995,0
+gpt-6-luna,sk,20,195,0,0,1021,0
+gpt-6-luna,pl,20,173,0,0,1040,0
+gpt-6-luna,de,20,183,0,33,1050,0
+gpt-6-luna,es,20,210,0,0,942,0
+gpt-6-luna,fr,20,216,0,0,1057,0
+gpt-6-luna,it,20,196,0,0,996,0
+prelude-9b-base,en,20,126,18,74,500,0
+prelude-9b-base,cs,18,92,22,156,898,0
+prelude-9b-base,sk,16,39,1,58,737,108
+prelude-9b-base,pl,18,77,22,62,1207,0
+prelude-9b-base,de,19,36,7,108,934,0
+prelude-9b-base,es,20,119,8,77,845,20
+prelude-9b-base,fr,20,74,4,94,739,5
+prelude-9b-base,it,20,159,15,63,743,0

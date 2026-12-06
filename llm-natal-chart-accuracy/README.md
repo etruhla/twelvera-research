@@ -3,8 +3,13 @@
 Data, code and review records for
 
 > Hnilica, V. (2026). *Factual Accuracy of Large Language Models in Natal Chart
-> Interpretation: A Comparative Study of 22 Models.* Preprint, version 1.0.
-> https://doi.org/10.5281/zenodo.24615466
+> Interpretation: A Comparative Study of 23 Models.* Preprint, version 2.0.
+> https://doi.org/10.5281/zenodo.24895363
+
+Version 2.0 (December 2026) supersedes version 1.0
+(https://doi.org/10.5281/zenodo.24615466, "… A Comparative Study of 22 Models").
+All version 1 files are unchanged; version 2 adds files whose names end in
+`-v2` and the folder `code/v2/` (see "Version 2 additions" below).
 
 Author: Vít Hnilica, Twelvera, Czech Republic,
 ORCID [0009-0000-9993-9648](https://orcid.org/0009-0000-9993-9648),
@@ -12,7 +17,7 @@ vit.hnilica@twelvera.com. Project page: https://twelvera.com/research
 
 The study asks whether a natal chart reading written by a language model agrees
 with the chart it describes. It does not address the validity of astrology.
-For 40 synthetic births, 22 models wrote readings under five input conditions
+For 40 synthetic births, 23 models wrote readings under five input conditions
 (P0 birth data only, P1 chart table, P2 table with row identifiers, P3 richer
 engine data, P4 engine data with a proprietary glossary and rules). An
 automatic detector compared stated signs, houses and aspects with the reference
@@ -21,7 +26,9 @@ chart, and a sample of its flags was reviewed by hand.
 ## Contents
 
 ```text
-paper/    The preprint (PDF), identical to the Zenodo version, and the graphical abstract (PNG).
+paper/    The preprint, version 1 (factual-accuracy-llm-natal-charts.pdf) and
+          version 2 (factual-accuracy-llm-natal-charts-v2.pdf), identical to
+          the Zenodo versions, and the version 2 graphical abstract (PNG).
 data/     Births, prompts and the readings themselves.
 results/  Per-reading detector output and the aggregated tables.
 review/   Manual classification of detector flags and of unflagged readings.
@@ -103,6 +110,24 @@ the first batches. Three models added on 25 November 2026 (GPT-6.2 Sol,
 GPT-6.1 Terra, GPT-5.6 Terra) were submitted with 16,000; the limits actually
 used are listed in Appendix D of the paper and echoed in the stored responses.
 
+## Version 2 additions
+
+Generated on 6 December 2026. Version 2 adds Prelude 9B, an open-weight base
+model (not instruction-tuned) run locally, in conditions P0–P3 and in the
+multilingual check, and GPT-6 Luna in P3, P4 and the multilingual check.
+Section 2.10 of the paper describes how the base model was prompted.
+
+| File | Content |
+| --- | --- |
+| `data/readings-v2.jsonl.gz` | 880 response records in the format of `readings-p0-p3.jsonl.gz`: 620 for Prelude 9B (`meta` holds the full prompt, the raw output, the stop reason, token counts and seconds; `text` is the output cut back to its last complete sentence) and 260 for GPT-6 Luna (P3 and multilingual; `meta` holds the response id, status and usage). GPT-6 Luna P4 readings are not included. |
+| `results/readings-v2.csv` | Per-reading detector output for the new main-experiment readings (720 rows, including GPT-6 Luna P4), same columns as `readings.csv`. `stav` = `kratky` marks a Prelude 9B reading shorter than 150 words after trimming, which is not analysed. |
+| `results/tables-stats-v2.csv` | Per model and condition, all 23 models: flagged known-time readings with Wilson intervals, claims, cost, requested and completed readings, words, prohibited statements. |
+| `results/birth-level-tests-v2.csv` | Birth-level permutation tests for all models, with Holm adjustment recomputed over the larger families. |
+| `results/multilingual-check-v2.csv` | Citation check in eight languages for the two added models (version 1 rows are in `multilingual-check.csv`). |
+| `results/tokens-and-cost-v2.csv` | Tokens, cost and (Prelude 9B) generation time for the new runs. |
+| `review/flag-classification-v2.json` | The 4 GPT-6 Luna P3/P4 flags added to Set 2 (P4 sentences withheld) and Set 3, a random sample of 20 Prelude 9B flags with context. |
+| `code/v2/` | Scripts of the version 2 runs and analysis: `prompt.py` and `run.py` (Prelude 9B through Ollama), `luna.py` (GPT-6 Luna through the Responses API; the key is read from the environment), `detektor.py` and `jazyky.py` (the version 1 detector and multilingual check, unchanged in logic), `prelude_texty.py`, `luna_texty.py`, `nove_jazyky_tokeny.py`, `stats_v2.py`, `supp_v2.py`, `figures_v2.py`, `ga_v2.py`. Rerun on the version 1 data, they reproduce every version 1 result. |
+
 ## What is not included
 
 The condition P4 input contains the proprietary Twelvera glossary and
@@ -112,7 +137,7 @@ Per-reading detector results for P4 are in `results/readings.csv`.
 ## Notes on the readings
 
 The readings are outputs of third-party language models, collected in
-November 2026 through the providers' APIs. They are published for research
+November and December 2026 through the providers' APIs (Prelude 9B: generated locally). They are published for research
 and verification. Astrological statements in them are not advice.
 
 ## Licence
