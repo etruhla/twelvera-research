@@ -1,0 +1,8 @@
+model,podminka,pozadavku,z_toho_opakovani,dokonceno,input_prumer,cached_prumer,output_prumer,reasoning_prumer,usd_celkem,usd_neuspesne,usd_na_dokonceny,limit_1000,sekund_prumer
+prelude-9b-base,P0,120,0,120,241,0,873,0,n/a,n/a,n/a,62,56.1
+prelude-9b-base,P1,120,0,120,739,0,972,0,n/a,n/a,n/a,100,61.8
+prelude-9b-base,P2,120,0,116,923,0,977,0,n/a,n/a,n/a,108,62.5
+prelude-9b-base,P3,120,0,120,6419,0,929,0,n/a,n/a,n/a,86,76.3
+gpt-6-luna,P2-lang,140,0,140,786,0,1552,467,0.12,,0.00085,,
+gpt-6-luna,P3,120,0,120,5947,3921,1001,330,0.131,,0.0011,,
+gpt-6-luna,P4,120,0,120,14023,8995,1065,372,0.232,,0.00193,,
