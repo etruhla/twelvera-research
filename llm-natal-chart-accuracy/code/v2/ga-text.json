@@ -12,7 +12,7 @@
  "c3": "The flagged share fell for 21 of 22\nmodels, by 8 to 98 percentage\npoints.",
  "c4": [
   "Give the model a computed\nchart instead of asking it to\nwork one out.",
-  "With the table, manual review\nconfirmed a basic factual error\nin 3 of 2,688 readings from\n11 selected models.",
+  "With the table, manual review\nconfirmed a basic factual error\nin 3 of 2,856 readings from\n11 selected models.",
   "Small open-weight models\nwere flagged in 12–69% of\nreadings even with the table."
  ],
  "cite1": "Hnilica, V. (2026). Factual accuracy of LLMs in natal charts, v2.",
